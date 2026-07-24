@@ -9,7 +9,7 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    min-height: 100vh;
+    min-height: 1vh;
     padding: 20px;
 }
 
@@ -24,8 +24,7 @@ body {
 #scrollContainer img {
     width: 100%;
     max-width: 900px;
-    height: auto;
-    display: block;
+    margin: auto;
 }
 
 #scrollContainer {
