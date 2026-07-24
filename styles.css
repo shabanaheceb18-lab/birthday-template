@@ -1,45 +1,65 @@
-@media screen and (min-width: 1101px) {
-    #outer-container {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-    }
-}
-#scrollContainer {
-    width: 30px;
-    height: auto;
-    overflow: hidden;
-    margin: 20px auto;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
+body {
+    background: #f5f5f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+#outer-container,
+#scrollContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#outer-container img,
 #scrollContainer img {
-    width: stretch;
-    height: stretch;
+    width: 100%;
+    max-width: 900px;
+    height: auto;
     display: block;
 }
 
-.open-vertical {
-    animation: openVertical 0.8s forwards;
+#scrollContainer {
+    width: 0;
+    height: auto;
+    overflow: hidden;
 }
 
+/* Vertical animation */
+.open-vertical {
+    animation: openVertical 0.5s ease forwards;
+}
+
+/* Horizontal animation */
 .open-horizontal {
-    animation: openHorizontal 1s forwards;
+    animation: openHorizontal 1s ease forwards;
 }
 
 @keyframes openVertical {
     from {
         height: 0;
     }
+
     to {
-        height: 600px;
+        height: auto;
     }
 }
 
 @keyframes openHorizontal {
     from {
-        width: 30px;
+        width: 0;
     }
+
     to {
-        width: 900px;
+        width: min(900px, 95vw);
     }
 }
