@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>birthday wishes</title>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+    <div id="outer-container" onclick="openScroll()">
+        <img src="./assets/card_outlet.png" alt="Birthday Image" id="myImage" class="fade-in" width="800" height="400"/>
+    </div>
+
+    <div id="scrollContainer" style="display: none;">
+        <img src="./assets/card_image.jpg" alt="Image 2">
+    </div>
+</body>
+<script>
+
+function openScroll() {
+    const scroll = document.getElementById("scrollContainer");
+
+    // Optional: Hide Image 1
+    document.getElementById("outer-container").style.display = "none";
+    scroll.style.display = "block";
+
+    // Start vertical animation
+    scroll.classList.add("open-vertical");
+
+    // After vertical animation completes, start horizontal animation
+    setTimeout(() => {
+        scroll.classList.add("open-horizontal");
+    }, 800);
+}
+</script>
+
+</html>

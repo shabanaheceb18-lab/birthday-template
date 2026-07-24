@@ -1,0 +1,45 @@
+@media screen and (min-width: 1101px) {
+    #outer-container {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+}
+#scrollContainer {
+    width: 30px;
+    height: auto;
+    overflow: hidden;
+    margin: 20px auto;
+}
+
+#scrollContainer img {
+    width: stretch;
+    height: stretch;
+    display: block;
+}
+
+.open-vertical {
+    animation: openVertical 0.8s forwards;
+}
+
+.open-horizontal {
+    animation: openHorizontal 1s forwards;
+}
+
+@keyframes openVertical {
+    from {
+        height: 0;
+    }
+    to {
+        height: 600px;
+    }
+}
+
+@keyframes openHorizontal {
+    from {
+        width: 30px;
+    }
+    to {
+        width: 900px;
+    }
+}
